@@ -6,6 +6,7 @@ import { courseRoutes } from "./routes/courses";
 import { contactRoutes } from "./routes/contact";
 import { emailComplianceRoutes } from "./routes/emailCompliance";
 import { leadRoutes } from "./routes/leads";
+import { dbaLeadRoutes } from "./routes/dbaLeads";
 import { paymentRoutes } from "./routes/payments";
 import { testSesRoutes } from "./routes/testSes";
 import { whatsappWebhookRoutes } from "./routes/whatsappWebhook";
@@ -52,12 +53,16 @@ export async function buildServer(whatsappService = new WhatsAppService()) {
     origin: [
       "http://localhost:3000",
       "http://localhost:3001",
+      "http://localhost:3005",
+      "http://127.0.0.1:3005",
       "https://britinstitute.uk",
       "https://www.britinstitute.uk",
       "https://sixfigurecareer.britinstitute.uk",
       "https://www.sixfigurecareer.britinstitute.uk",
       "https://learnifyops.com",
-      "https://www.learnifyops.com"
+      "https://www.learnifyops.com",
+      "https://dba.learnifyops.com",
+      "https://www.dba.learnifyops.com"
     ],
     methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
   });
@@ -71,6 +76,7 @@ export async function buildServer(whatsappService = new WhatsAppService()) {
   await fastify.register(courseRoutes);
   await fastify.register(contactRoutes);
   await fastify.register(leadRoutes);
+  await fastify.register(dbaLeadRoutes);
   await fastify.register(paymentRoutes);
   await fastify.register(emailComplianceRoutes);
   await fastify.register(testSesRoutes);
