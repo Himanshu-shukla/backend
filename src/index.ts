@@ -61,8 +61,8 @@ export async function buildServer(whatsappService = new WhatsAppService()) {
       "https://www.sixfigurecareer.britinstitute.uk",
       "https://learnifyops.com",
       "https://www.learnifyops.com",
-      "https://dba.learnifyops.com",
-      "https://www.dba.learnifyops.com"
+      "https://apply.learnifyops.com",
+      "https://www.apply.learnifyops.com"
     ],
     methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
   });

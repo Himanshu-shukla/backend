@@ -189,7 +189,7 @@ test("buildServer allows DBA frontend and Brit Institute CORS origins and regist
   const server = await buildServer();
   try {
     for (const origin of [
-      "https://dba.learnifyops.com",
+      "https://apply.learnifyops.com",
       "http://localhost:3005",
       "https://britinstitute.uk",
     ]) {
